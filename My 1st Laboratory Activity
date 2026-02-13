@@ -1,0 +1,27 @@
+# Declare and initialize Variables
+
+name = "Haezelle Grace M. Velez"
+course_year_section = "BSCS2A"
+age = 19  # numeric literal (no quotation marks)
+sex = "Female"
+birthday = "April 15 2006"
+address = "Pitac Tibiao Antique"
+zip_code = "5707"
+email_address = "velezhaezelle9@gmail.com"
+favorite_color = "Yellow Green"
+favorite_food = "Fudgee Bar"
+
+# Print Personal Details
+
+print("Personal Details")
+print("---------------------------")
+print("Name:", name)
+print("Course, Year & Section:", course_year_section)
+print("Age:", age)
+print("Sex:", sex)
+print("Birthday:", birthday)
+print("Address:", address)
+print("Zip Code:", zip_code)
+print("Email Address:", email_address)
+print("Favorite Color:", favorite_color)
+print("Favorite Food:", favorite_food)
