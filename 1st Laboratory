@@ -1,0 +1,26 @@
+# Declare and Initialize Variables
+
+Define personal details
+name = "Haezelle Grace "
+age = '19'
+nationality = "Filipino"
+language = "Tagalog"
+address = "Pitac Tibiao Antique"
+year_&_section= "2A"
+hobby = "Playing Badminton"
+favorite_food = "Fudgee Bar"
+favorite_color = "Yellow Green"
+sex = "Female"
+
+Print personal details
+print("Name:", name)
+print("Age:", age)
+print("Nationality:", nationality)
+print("Language:", language)
+print("Address:", address)
+print("Year & Section:", year & section)
+print("Hobby:", hobby)
+print("Favorite Food:", favorite_food)
+print("Favorite Color:", favorite_color)
+print("Sex:", sex)
+
