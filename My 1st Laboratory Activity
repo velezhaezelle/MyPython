@@ -2,7 +2,7 @@
 
 name = "Haezelle Grace M. Velez"
 course_year_section = "BSCS2A"
-age = '19' 
+age = 19
 sex = "Female"
 birthday = "April 15 2006"
 address = "Pitac Tibiao Antique"
